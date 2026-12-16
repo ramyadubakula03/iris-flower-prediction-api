@@ -1,0 +1,9 @@
+myenv/
+ml_env/
+myenv313/
+myenv64/
+__pycache__/
+*.pyc
+.env
+.vscode/
+
